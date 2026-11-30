@@ -1,4 +1,4 @@
-# ghost-probe
+# ghost-word-probe
 
 The Ghost Probe checks whether a word names a real mechanism or only carries borrowed value, and gives one of three verdicts: GHOST, REAL or SPLIT. This package is its reader.
 
@@ -13,7 +13,7 @@ It pairs with the Noun Probe (https://azus.ai/tools/noun-probe/): the Ghost Prob
 ## Install
 
 ```
-pip install ghost-probe
+pip install ghost-word-probe
 ```
 
 It needs nothing beyond Python 3.11 or later.

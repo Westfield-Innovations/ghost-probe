@@ -41,7 +41,7 @@ jobs:
     if: github.event_name == 'release' && github.event.action == 'published'
     environment:
       name: pypi
-      url: https://pypi.org/project/ghost-probe/
+      url: https://pypi.org/project/ghost-word-probe/
 
     permissions:
       id-token: write  # Required for OIDC trusted publishing
