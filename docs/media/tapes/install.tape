@@ -52,11 +52,15 @@ Type `report = ghost_probe.run(subject="a thermostat",`
 Enter
 Type `    boundary="home heating, not feelings about comfort", ask=my_ai)`
 Enter
-Type `lines = report.splitlines()`
+Type `credit = [l.strip() for l in report.splitlines()[-4:]]`
 Enter
-Type `print("Verdict:", re.search(r"\b(GHOST|REAL|SPLIT)\b", report).group(0))`
+Type `lines = [l.replace("**", "").strip() for l in report.splitlines()]`
 Enter
-Type `print(*lines[-4:], sep="\n")`
+Type `body = [l for l in lines if l and l not in credit and l.strip("-─# ")]`
+Enter
+Type `verdict = re.search(r"^\W*(GHOST|REAL|SPLIT)\b", report, re.M).group(1)`
+Enter
+Type `print("Verdict: " + verdict, "", body[-1], "", *credit, sep="\n")`
 Enter
 Type "EOF"
 Enter
@@ -68,4 +72,4 @@ Sleep 500ms
 Hide
 Wait+Screen@120s /Edition used/
 Show
-Sleep 4s
+Sleep 6s
