@@ -10,6 +10,10 @@ The words of the Ghost Probe live only at that address. People read them there. 
 
 It pairs with the Noun Probe (https://azus.ai/tools/noun-probe/): the Ghost Probe asks whether a word names anything at all; the Noun Probe pins a surviving word to one job.
 
+Install the package from PyPI and run it with your own AI in under a minute:
+
+![Install the ghost-probe package and run it with an AI](https://raw.githubusercontent.com/Westfield-Innovations/ghost-probe/main/docs/media/install.gif)
+
 ## Install
 
 ```
